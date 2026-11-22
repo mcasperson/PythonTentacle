@@ -34,6 +34,9 @@ ENV DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=1
 # Install pip packages globally
 ENV PIP_BREAK_SYSTEM_PACKAGES=1
 
+# Disable docker in docker
+ENV DISABLE_DIND=True
+
 # Copy our entrypoint startup script into the container image
 COPY entrypoint.sh /usr/local/bin/entrypoint.sh
 RUN chmod +x /usr/local/bin/entrypoint.sh
