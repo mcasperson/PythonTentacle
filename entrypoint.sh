@@ -14,7 +14,7 @@ if [ ! -f "$CONFIG_PATH" ]; then
     /opt/octopus/tentacle/Tentacle register-worker \
         --instance "Tentacle" \
         --server "http://localhost" \
-        --name "FedoraNuc" \
+        --name "TestWorker" \
         --comms-style "TentacleActive" \
         --server-comms-port "10943" \
         --apiKey "${OCTOPUS_API_KEY}" \
