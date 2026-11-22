@@ -13,13 +13,13 @@ if [ ! -f "$CONFIG_PATH" ]; then
     echo "Registering worker with Octopus Server..."
     /opt/octopus/tentacle/Tentacle register-worker \
         --instance "Tentacle" \
-        --server "https://mattc.octopus.app" \
+        --server "http://localhost" \
         --name "FedoraNuc" \
         --comms-style "TentacleActive" \
         --server-comms-port "10943" \
         --apiKey "${OCTOPUS_API_KEY}" \
-        --space "AI Server" \
-        --workerpool "AI Server" \
+        --space "Default" \
+        --workerpool "Default" \
         --force
 fi
 
